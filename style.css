@@ -85,6 +85,34 @@
     border: 2px solid purple;
     background-color: rgb(246, 237, 246);
 }
-.summarycard:hover{
-    transform: translate
+.period-filter{
+    display: flex;
+    gap:20px;
+    align-items: center;
+}
+.period-filter button{
+    border:none;
+    background-color: white;
+    padding: 10px 15px;
+    font-size: 15px;
+    position:relative;
+}
+.period-filter button::after{
+    content: "";
+    position: absolute;
+    bottom: 0 ;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: green;
+}
+.period-filter button.active::after {
+    width: 100%;
+}
+#expense-overview{
+    display: flex;
+    justify-content: space-between;
+    align-items:center;
+    margin-top: 25px;
+    margin-bottom:30px;
 }
