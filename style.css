@@ -109,10 +109,15 @@
 .period-filter button.active::after {
     width: 100%;
 }
-#expense-overview{
+.overview-header{
     display: flex;
     justify-content: space-between;
     align-items:center;
-    margin-top: 25px;
-    margin-bottom:30px;
+}
+.expense-chart{
+    background-color:grey;
+    border: 2px solid transparent;
+    border-radius: 10px;
+    padding: 10px;
+    height: 20px;
 }
