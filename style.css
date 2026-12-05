@@ -142,6 +142,11 @@
     padding: 10px;
     min-height: 300px;
 }
+.section-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
 #quick-actions{
     background-color:white;
     border: 2px solid grey;
