@@ -54,7 +54,7 @@
     flex: 1;
     min-width: 0;
 }
-.dashboard-header{
+.dashboard-header, .transaction-header{
     display: flex;
     justify-content: space-between;
     align-items:center;
