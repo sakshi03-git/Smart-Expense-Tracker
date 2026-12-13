@@ -52,6 +52,12 @@
     flex-direction: column;
     gap:20px;
 }
+.panel{
+    border: 2px solid grey;
+    border-radius: 20px;
+    background-color: white;
+    padding: 10px;
+}
 
 /* ================================================================================================
                                              SIDEBAR                                               
@@ -63,7 +69,6 @@
 .sidebar{
     background-color: #0D2645;
     color: white;
-    padding-left: 10px;
     width: 250px;
     flex-shrink: 0;
     padding: 15px;
@@ -84,11 +89,7 @@
     padding: 6px 12px;
     border-radius: 10px;
 }
-.sidebar a:hover{
-    border: 2px solid rgb(51, 131, 112);
-    background-color: rgb(51, 131, 112);
-}
-.sidebar a.active{
+.sidebar a:hover, .sidebar a.active{
     border: 2px solid rgb(51, 131, 112);
     background-color: rgb(51, 131, 112);
 }
@@ -103,6 +104,11 @@
     text-align: center;
     font-size: 13px;
 }
+
+/* ================================================================================================
+                                 DASHBOARD(index.html) 
+=================================================================================================*/
+
 .period-filter{
     display: flex;
     gap:20px;
@@ -132,32 +138,10 @@
     justify-content: space-between;
     align-items:center;
 }
-#expense-overview{
-    background-color:white;
-    border: 2px solid grey;
-    border-radius: 10px;
-    padding: 10px;
+#expense-overview, #monthly-spending-trend{
     min-height: 280px;
 }
-#monthly-spending-trend{
-    background-color:white;
-    border: 2px solid grey;
-    border-radius: 10px;
-    padding: 10px;
-    min-height: 280px;
-}
-#recent-transactions{
-    background-color:white;
-    border: 2px solid grey;
-    border-radius: 10px;
-    padding: 10px;
-    min-height: 300px;
-}
-#budgets{
-    background-color:white;
-    border: 2px solid grey;
-    border-radius: 10px;
-    padding: 10px;
+#recent-transactions, #budgets{
     min-height: 300px;
 }
 .section-header{
@@ -166,17 +150,11 @@
     align-items: center;
 }
 #quick-actions{
-    background-color:white;
-    border: 2px solid grey;
-    border-radius: 10px;
-    padding: 10px;
     min-height: 300px;
+    display: flex;
+    flex-direction: column;
 }
 #your-goal{
-    background-color:white;
-    border: 2px solid grey;
-    border-radius: 10px;
-    padding: 10px;
     min-height:100px;
 }
 #recent-transactions button, #budgets button{
@@ -202,16 +180,13 @@
 =================================================================================================*/
 
 #all-transactions{
-    border: 2px solid grey;
-    background-color: white;
-    border-radius: 20px;
-    height: 520px;
+    min-height: 720px;
 }
 #filter-transactions, #quick-summary{
-     border: 2px solid grey;
-    background-color: white;
-    border-radius: 20px;
-    height: 250px;
+    min-height: 350px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
 }
 
 /* ================================================================================================
@@ -220,30 +195,46 @@
 
 #category-budget{
     min-height: 500px;
-    border: 2px solid grey;
-    border-radius: 20px;
-    background-color: white;
-    padding: 10px;
 }
 #new-budget{
     min-height: 100px;
-    border: 2px solid grey;
-    border-radius: 20px;
-    background-color: white;
-    padding: 10px;
     margin-top: 20px;
 }
 #budget-overview{
     min-height: 300px;
-    border: 2px solid grey;
-    border-radius: 20px;
-    background-color: white;
-    padding: 10px;
 }
 #recent-budget{
     min-height: 300px;
-    border: 2px solid grey;
-    border-radius: 20px;
-    background-color: white;
-    padding: 10px;
+}
+
+/* ================================================================================================
+                                 REPORTS(reports.html) 
+=================================================================================================*/
+ 
+.layout{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    padding: 20px;
+    gap: 20px;
+}
+#monthly-overview, #spending-by-category, #quick-insights, #category-wise-report, #recent-reports, #spending-trend{
+    min-height: 310px;
+}
+
+/* ================================================================================================
+                                 GOALS(goals.html) 
+=================================================================================================*/
+
+#my-goals{
+    min-height: 500px;
+}
+#quote{
+    min-height: 100px;
+    margin-top: 20px;
+}
+#goal-summary{
+    min-height: 300px;
+}
+#goal-progress{
+    min-height: 300px;
 }
